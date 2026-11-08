@@ -1,4 +1,4 @@
-# D3PLOY — Web3 Vercel
+# deployermaxxing
 
 > A censorship-resistant deployment platform where sites live on IPFS, resolve through ENS, and cannot be governed by any single entity.
 
